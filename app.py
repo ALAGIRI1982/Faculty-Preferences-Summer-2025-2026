@@ -21,7 +21,7 @@ from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, Tabl
 # -----------------------------
 # PAGE CONFIG & STYLING
 # -----------------------------
-st.set_page_config(page_title="TRA Lab Course Preference System | V9", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(page_title="SCORE Preference Hub | V9", layout="wide", initial_sidebar_state="collapsed")
 # Emergency native fallback: append ?native=1 to the application URL.
 _USE_NATIVE = str(st.query_params.get("native", "")).strip() == "1"
 
